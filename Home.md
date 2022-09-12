@@ -1,3 +1,24 @@
-Welcome to the 3D-2D wiki!
+# 3D-2D Sprite Tool
 
-This page is currently being worked on and will soon be available. Check back here soon for the documentation on the new 3D-2D Sprite Tool!
+## Overview
+
+
+
+## Main Pane
+
+### Model Tab
+
+### Attachments Tab
+
+## Viewport
+
+### Controls
+
+## Animation Player
+
+## Export Options
+
+## Exporting from Blender
+
+## Current limitations
+
