@@ -1,37 +1,17 @@
 # 3D-2D Sprite Tool
 
+Welcome to the 3D-2D Sprite Tool wiki!
+
+This wiki contains the documentation on the 3D-2D Sprite Tool for [GameMaker](https://gamemaker.io/en).
+
 ## Overview
 
 ![Overview](/images/Overview.png)
 
-## Main Pane
+1. Top Menu Bar, where you can find the typical `File` menu. Under `File` you can create a new empty project, save the current one or load a saved project.
+2. This is the [Main Pane](Main.md), where you will spend most time configuring your models and lighting.
+3. In this [Viewport](Viewport.md) you can navigate around the model, see what it looks like from any side and also change its position, rotation and scale using a transformation gizmo.
+4. This is the [Animation Player](Animation_Player.md), where you see preview of every frame of the currently selected animation, configure animation framerate and select which animation frames you would like to export.
 
-### Model Tab
-
-![Model_Tab](/images/Model_Tab.png)
-
-### Attachments Tab
-
-![Attachments_Tab](/images/Attachments_Tab.png)
-
-## Viewport
-
-![Viewport](/images/Viewport.png)
-
-### Controls
-
-|---|---|---|
-|![Move Gizmo](/images/Gizmo_Move.png)|![Rotate Gizmo](/images/Gizmo_Rotate.png)|![Scale Gizmo](/images/Gizmo_Move.png)|
-
-## Animation Player
-![Animation Player](/images/Animation_Player.png)
-## Export Options
-![Export Options](/images/Export_Options.png)
-## Exporting from Blender
-![Exporting from Blender](/images/Exporting_from_Blender.png)
-![Apply Transforms in Blender](/images/Apply_Transforms_Blender.png)
-from the top menu inside of your 3D Viewport.
-File formats that are currently enabled for loading in SpriteTool are FBX, OBJ, glTF 2.0 and COLLADA. The first two are the most widely used in game development today. File format you choose should not affect what the model is going to look like after importing it into SpriteTool, except for its default orientation in space. This is caused by the fact that different file formats use different coordinate systems. This can be easily fixed by rotating and scaling the model in SpriteTool, or you can find out which settings work the best for given file format. For FBX I’ve had the most success with -X axis as forward and -Z axis as up:
-![FBX Export Preset for Blender](/images/FBX_Preset_Blender.png)
 ## Current limitations
-Because of the shaders currently used for rendering models and the vertex format specified in them, all models loaded need to have texture coordinates (i.e. be UV unwrapped) and have normal vectors. If you do not wish to use textures, you could for example simply use the “Smart UV projection” option in Blender just to ensure the texture coordinates are there. There is also a limit of maximum bones that a model can have currently set to 128. If your model has more bones than that, it will not render correctly!
+Because of the shaders currently used for rendering models and the vertex format specified in them, all models loaded need to have texture coordinates (i.e. be [UV unwrapped](https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/index.html)) and have normal vectors. If you do not wish to use textures, you could for example simply use the [Smart UV Project](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/uv.html#bpy-ops-uv-smart-project) option in Blender just to ensure the texture coordinates are there. There is also a limit of maximum bones that a model can have currently set to 128. If your model has more bones than that, it will not render correctly!
