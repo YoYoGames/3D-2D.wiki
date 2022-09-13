@@ -33,7 +33,6 @@ The Viewport is where you can look at the model from all sides.
 |left-click model/attachment|select model or attachment|
 |hold left mouse|transform using the selected gizmo, hold `Escape` to undo and cancel the transformation|
 |`Alt`          |Hold while dragging a gizmo to temporarily disable snapping to grid and angle snapping|
-|`Ctrl`         |Hold while dragging a gizmo to increase the precision|
 |`Tab`          |change between move, rotate and scale modes of the transformation gizmo
 
 |Move                                 |Rotate                                   |Scale                                 |
