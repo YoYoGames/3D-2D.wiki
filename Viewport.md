@@ -1,5 +1,7 @@
 ## Viewport
 
+The Viewport is where you can look at the model from all sides.
+
 ![Viewport](/images/Viewport.png)
 
 1. Here you can select from predefined camera views. If you change the camera angle, this automatically changes to option `Custom`.
@@ -16,16 +18,23 @@
 
 ### Controls
 
-- Buttons `WASD` move the camera forward, backwards, to the left and to the right respectively.
-- Button `E` moves the camera up and `Q` button moves the camera down.
-- Mouse wheel controls the camera zoom.
-- Holding the mouse wheel and dragging also changes the camera position.
-- Holding the right mouse button and dragging changes the camera direction.
-- Button `F` resets camera zoom and position.
-- Left clicking a model or an attachment selects it and reveals a transformation gizmo, using which you can move, rotate and scale models.
-- Left clicking a gizmo starts transforming the selected model. While still holding the left mouse button, you can also press `Escape` to undo and cancel the transformation.
-- Holding `Alt` while dragging the gizmo temporarily disabled snapping to grid and angle snapping.
-- `Tab` changes between move, rotate and scale modes of the transformation gizmo.
+> **IMPORTANT**  
+> 
+
+|Button        |Description|
+|--------------|-----------|
+|`WASD`        |move the camera forward, backwards, to the left and to the right respectively|
+|`E`           |move the camera up|
+|`Q`           |move the camera down|
+|mouse wheel up/down  |zoom in/out|
+|hold middle mouse|change camera position by dragging|
+|Hold Right mouse button|change camera direction|
+|`F`           |reset camera zoom and position
+|left-click model/attachment|select model or attachment|
+|hold left mouse|transform using the selected gizmo, hold `Escape` to undo and cancel the transformation|
+|`Alt`          |Hold while dragging a gizmo to temporarily disable snapping to grid and angle snapping|
+|`Ctrl`         |Hold while dragging a gizmo to increase the precision|
+|`Tab`          |change between move, rotate and scale modes of the transformation gizmo
 
 |Move                                 |Rotate                                   |Scale                                 |
 |-------------------------------------|-----------------------------------------|--------------------------------------|
