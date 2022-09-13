@@ -4,6 +4,8 @@ Welcome to the 3D-2D Sprite Tool wiki!
 
 This wiki contains the documentation on the 3D-2D Sprite Tool for [GameMaker](https://gamemaker.io/en).
 
+On this page you can find an overview of the tool with a short explanation of its different parts.
+
 ## Overview
 
 ![Overview](/images/Overview.png)
@@ -14,4 +16,6 @@ This wiki contains the documentation on the 3D-2D Sprite Tool for [GameMaker](ht
 4. This is the [Animation Player](Animation_Player.md), where you see preview of every frame of the currently selected animation, configure animation framerate and select which animation frames you would like to export.
 
 ## Current limitations
-Because of the shaders currently used for rendering models and the vertex format specified in them, all models loaded need to have texture coordinates (i.e. be [UV unwrapped](https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/index.html)) and have normal vectors. If you do not wish to use textures, you could for example simply use the [Smart UV Project](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/uv.html#bpy-ops-uv-smart-project) option in Blender just to ensure the texture coordinates are there. There is also a limit of maximum bones that a model can have currently set to 128. If your model has more bones than that, it will not render correctly!
+- All models loaded need to have texture coordinates (i.e. be [UV unwrapped](https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/index.html)) and have normal vectors because of the shaders currently used for rendering models and the vertex format specified in them.
+- If you do not wish to use textures, you could for example simply use the [Smart UV Project](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/uv.html#bpy-ops-uv-smart-project) option in Blender just to ensure the texture coordinates are there.
+- There is also a limit of maximum bones that a model can have currently set to 128. If your model has more bones than that, it will not render correctly!
