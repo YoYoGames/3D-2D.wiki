@@ -22,7 +22,7 @@
 3. Using this input you can load an attachment model. The rest of the attachment’s settings are not visible until its model is loaded.
 4. Using this input you can change the name of the attachment.
 5. If the main model is animated, you can select this dropdown to attach the attachment to a specific bone of the main model and its position and rotation becomes relative to the bone.
-6. Here you can configure the attachment’s position, rotation and scale.
+6. Here you can configure the attachment’s transformation: its position, rotation and scale relative to the bone that it is attached to.
 7. Using these two buttons you can flip the attachment’s texture coordinates horizontally and vertically if required.
 8. Here you can find all the materials that the attachment has and you can configure the same way as you would for the main model.
 9. Using this button you can delete the selected attachment.
