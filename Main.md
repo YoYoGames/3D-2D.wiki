@@ -32,7 +32,9 @@ Here you can enable/disable and configure the color of the ambient light.
 
 #### Directional Lights
 
-Here you can configure directional lights. The `Enabled` checkbox enables/disabled all added directional lights. Using the `Add` button you can add more directional lights. Maximum is 8. Each directional light has its own direction and color and can be enabled disabled using the eye icon button. You can use the trash can icon button to delete a directional light.
+![Direction_Light](/images/Directional_Light.png)
+
+Here you can configure directional lights. The `Enabled` checkbox enables/disabled all added directional lights. Using the `Add` button you can add more directional lights. The maximum that you can define is 8. Each directional light has its own direction and color and can be enabled disabled using the eye icon button. You can use the trash can icon button to delete a directional light.
 
 ### Attachments Tab
 
