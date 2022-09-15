@@ -4,8 +4,13 @@ The Viewport is where you can look at the model from all sides.
 
 ![Viewport](/images/Viewport.png)
 
-1. Here you can select from predefined camera views. If you change the camera angle, this automatically changes to option `Custom`.
-2. A floating toolbar with handy buttons, though some of those are not yet functional! Following is a list of buttons when going from the left to the right:
+### Camera
+
+Here you can select from predefined camera views. If you change the camera angle, this automatically changes to option `Custom`.
+
+### Viewport Controls
+
+A floating toolbar with handy buttons, though some of those are not yet functional! Following is a list of buttons when going from the left to the right:
     1. Toggles grid. Caret opens a menu where you can control grid size and toggle snapping to grid.
     2. Zoom farther from the model.
     3. Reset zoom.
@@ -13,8 +18,14 @@ The Viewport is where you can look at the model from all sides.
     5. Reset zoom and camera position.
     6. Caret opens a menu with additional gizmo settings.
     7. Change between move, rotate and scale gizmo.
-3. Opens [Export Options](Export_Options.md) pane.
-4. A collapsible Render Preview, where you can see what the model is going to look like when exported into sprites. You can use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options.md) pane.
+
+### Export Options
+
+Opens [Export Options](Export_Options.md) pane.
+
+### Render Preview
+
+A collapsible Render Preview, where you can see what the model is going to look like when exported into sprites. You can use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options.md) pane.
 
 ### Controls
 
