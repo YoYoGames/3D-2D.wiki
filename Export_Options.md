@@ -8,6 +8,9 @@ In the Export Options panel you can find all settings related to the sprite expo
 
 In this viewport you can see a preview of what your model is going to look like when exported into sprites. It shows the model at the current frame viewed from the selected camera.
 
+> **IMPORTANT** The current version of the Sprite Tool doesn't ensure yet that all frames of an animation will be inside the sprite size that you select.  
+You might need to do some trial and error with the [Transform](#Transform) and check the imported animations to see if they all play correctly.
+
 ### Sprite Size
 
 Here you can configure the size of the exported sprites.
