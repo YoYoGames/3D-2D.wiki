@@ -22,7 +22,7 @@ This is where you will spend most time configuring your models and lighting.
 In the Viewport you can navigate around the model, see what it looks like from any side and also change its position, rotation and scale using a transformation gizmo.
 
 ### [Animation Player](Animation_Player.md)
-This is where you a see preview of every frame of the currently selected animation, configure animation framerate and select which animation frames you would like to export.
+This is where you see a preview of every frame of the currently selected animation, configure animation framerate and select which animation frames you would like to export.
 
 ## Exporting from Blender
 
