@@ -59,7 +59,7 @@ This may not be too clear and you might want to rename the sprites. Here we will
 All the new sprites get the tag `player`, all sprites under the "idle" group get the `idle` tag, etc.
 For the sprites shown in the screenshot above it means that they get two tags: `player` and `idle`.
 
-### Setting the origin
+### Setting The Origin
 
 The newly added sprites don't have their origin at (0, 0). And the Sprite Tool currently doesn't support exporting the value of the origin. You have to set this manually for all sprites.
 
@@ -69,8 +69,26 @@ For the player character used in this example we set the origin to an x value of
 
 ### Coding basic movement and updating the sprite
 
+Create a new object `obj_player` and assign it the `spr_player_idle0` sprite. Idle means that the sprite will play the "idle" animation by default and the 0 indicates that its default orientation will be 0 degrees.
 
+```gml
+/// Step Event
+var dx = keyboard_check(vk_right) - keyboard_check(vk_left);
+var dy = keyboard_check(vk_down) - keyboard_check(vk_up);
+```
 
-### The final result
+Right and left will move the player diagonally. Up and down will move the player diagonally as well, along the other axis.
+
+### Prefetching Textures
+
+**TODO**
+
+### The Final Result
 
 ![Result](/images/Result.gif)
+
+### Other Camera Perspectives
+
+This example showed just one of the possible camera perspectives that you can use with the Sprite Tool. Other cameras result in the game world being viewed in other perspectives.
+
+If you want to learn more about setting up for different camera perspectives, see [Setting Up Different Cameras](Setting_Up_Different_Cameras.md).
