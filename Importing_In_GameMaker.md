@@ -21,11 +21,10 @@ Click the `Export` button here to generate the images.
 
 At the moment this is only a single model. You will likely want to export more than just a player character.
 
-When exporting multiple models you'll want to make sure that the lighting is the same on all of them.
-
+When exporting multiple models you'll want to make sure that the lighting is the same on all of them.  
 This can be done by applying the same lighting to all sprites by using the same lights (ambient and diffuse) in the Sprite Tool.
 
-A way to do this is to create a "template" save file in the Sprite Tool that has the ambient and diffuse light settings that you want to use for all of them.  
+A way to do this is by creating a "template" save file in the Sprite Tool that has the ambient and diffuse light settings that you want to use for all of them.  
 Then, when loading your models into the tool, make sure to start from the template file.
 
 Models exported with different lighting may look very different when they are exported: 
@@ -65,7 +64,7 @@ The newly added sprites don't have their origin at (0, 0). And the Sprite Tool c
 
 This can be done for all sprites at once by selecting them all and then changing the x and y value in the [Inspector](https://manual.yoyogames.com/IDE_Tools/The_Inspector.htm).
 
-For the player character used in this example we set the origin to an x of 128 and an y of 168, which is somewhere in the middle between the character's feet. This is an appropriate value for the origin.
+For the player character used in this example we set the origin to an x value of 128 and a y value of 168, which is somewhere in the middle between the character's feet. This is an appropriate value for the origin.
 
 ### Coding basic movement and updating the sprite
 
