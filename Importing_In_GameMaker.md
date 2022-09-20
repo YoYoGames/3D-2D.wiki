@@ -2,18 +2,24 @@
 
 Once you have exported a couple of images using the Sprite Tool you can import them in GameMaker and create sprites from them.
 
-In this short tutorial we will look at the steps needed to create a moving player character with a couple of animations: idle, attacking and running.
+In this short tutorial we will look at the steps needed to create a player character that moves in 8 directions with a couple of animations: idle, attacking and running.
+
+### Result of the export
+
+After exporting by clicking `Export` in the [Export Options](Export_Options.md) you should have a list of PNG images in the folder that you exported to. It looks something like the following: 
+
+![Image Folder Contents](/images/Image_Folder_Contents.png)
 
 ### Same environment, same lighting
 
 If you want to import several renders of different models into GameMaker you'll want to make sure that the lighting is the same on all of them.  
 
-This can be done by applying the same lighting to all sprites by using the same lights (ambient and diffuse) in the Sprite Tool.  
+This can be done by applying the same lighting to all sprites by using the same lights (ambient and diffuse) in the Sprite Tool.
 
 What you can do is create a "template" save file in the Sprite Tool that has the ambient and diffuse light settings that you want to use for all of them.  
 Then, when loading your models into the tool, make sure to start from the template file.
 
-Models exported with different lighting set may look very different when they are exported: 
+Models exported with different lighting may look very different when they are exported: 
 
 |Intended lighting setup (ambient+diffuse)|Setup with a missing diffuse light (only ambient)|
 |----|----|
