@@ -49,6 +49,7 @@ You can import all sprites at once by selecting them on your computer and then d
 
 All sprites are created with a name that corresponds to the filename: 
 
+![Sprites Unstructured](/images/Sprites_Unstructured.png)
 
 This may not be too clear and you might want to rename the sprites. Here we will add a `spr_` prefix and remove the part starting with `_strip`. All sprites of a given animation will also go into their own group (see [The Asset Browser](https://manual.yoyogames.com/Introduction/The_Asset_Browser.htm)): 
 
