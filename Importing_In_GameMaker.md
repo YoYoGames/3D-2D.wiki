@@ -2,11 +2,11 @@
 
 Once you have exported a couple of images using the Sprite Tool you can import them in GameMaker and create sprites from them.
 
-On this page we will look at the steps needed to create a player character viewed using an isometric 45 degree camera that can move in 8 directions with a couple of animations: idle, attacking and running.
+Here we will look at the steps needed to create a player character viewed using an isometric 45 degree camera that can move in 8 directions with a couple of animations: idle, attacking and running.
 
 ### Exporting Sprites
 
-First you need a couple of sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options.md) panel: 
+First you need to export a couple of sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options.md) panel: 
 
 ![Image](/images/Export_Settings_Example.png)
 
@@ -15,7 +15,7 @@ The camera is an isometric camera that looks at the character from a 45 degree a
 The model has been moved along the z axis by -1 to make sure it is nicely centered on the final image and the scale is set to 0.8 to make sure the entire animation stays within the 256x256 region.  
 Rotations is set to 8 as the character needs animations in 8 directions.
 
-Click the `Export` button here to generate the images. The tool will then export all the images and display the progress: 
+Click the `Export` button here to generate the images. The tool will export all the images and display the progress: 
 
 ![Sprite Tool Processing](/images/Sprite_Tool_Processing.gif)
 
@@ -78,4 +78,4 @@ Once you have all the sprites imported you can use them for an animated player c
 ### Other Camera Perspectives
 
 This example shows just one of the possible camera perspectives that you can use with the Sprite Tool. Other cameras result in the game world being viewed in other perspectives.  
-Do have a try at experimenting with the different camera setups and find the one that you like the most!
+If you want you can have a try at experimenting with the different camera setups and find the one that you like the most!

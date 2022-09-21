@@ -26,9 +26,9 @@ This is where you see a preview of every frame of the currently selected animati
 
 ## Exporting from Blender
 
-You may already have a model file, complete with textures and animations. If not you can create a model in [Blender](https://www.blender.org/).
+You may already have a model file, complete with textures and animations. If not you can create or import a model in [Blender](https://www.blender.org/) and export it for use with the Sprite Tool.
 
-To learn more about how to prepare models for use with the Sprite Tool and how to export them, see [Exporting_From_Blender](Exporting_From_Blender.md).
+To learn more about how to prepare models for use with the Sprite Tool and how to export them, see [Exporting From Blender](Exporting_From_Blender.md).
 
 ## Importing in GameMaker
 
