@@ -15,9 +15,9 @@ The camera is an isometric camera that looks at the character from a 45 degree a
 The model has been moved along the z axis by -1 to make sure it is nicely centered on the final image and the scale is set to 0.8 to make sure the entire animation stays within the 256x256 region.  
 Rotations is set to 8 as the character needs animations in 8 directions.
 
-Click the `Export` button here to generate the images.
+Click the `Export` button here to generate the images. The tool will then export all the images and display the progress: 
 
-
+![Sprite Tool Processing](/images/Sprite_Tool_Processing.gif)
 
 #### Exporting Multiple Sprites
 
@@ -61,7 +61,7 @@ This may not be too clear and you might want to rename the sprites. Here we will
 All the new sprites get the tag `player`, all sprites under the "idle" group get the `idle` tag, etc.
 For the sprites shown in the screenshot above it means that they get two tags: `player` and `idle`.
 
-### Setting The Origin
+### Setting The Origins
 
 The newly added sprites don't have their origin at (0, 0). And the Sprite Tool currently doesn't support exporting the value of the origin. You have to set this manually for all sprites.
 
@@ -69,28 +69,13 @@ This can be done for all sprites at once by selecting them all and then changing
 
 For the player character used in this example we set the origin to an x value of 128 and a y value of 168, which is somewhere in the middle between the character's feet. This is an appropriate value for the origin.
 
-### Coding basic movement and updating the sprite
+### The Result
 
-Create a new object `obj_player` and assign it the `spr_player_idle0` sprite. Idle means that the sprite will play the "idle" animation by default and the 0 indicates that its default orientation will be 0 degrees.
-
-```gml
-/// Step Event
-var dx = keyboard_check(vk_right) - keyboard_check(vk_left);
-var dy = keyboard_check(vk_down) - keyboard_check(vk_up);
-```
-
-Right and left will move the player diagonally. Up and down will move the player diagonally as well, along the other axis.
-
-### Prefetching Textures
-
-**TODO**
-
-### The Final Result
+Once you have all the sprites imported you can use them for an animated player character. Using the sprites imported above it looks like this: 
 
 ![Result](/images/Result.gif)
 
 ### Other Camera Perspectives
 
-This example showed just one of the possible camera perspectives that you can use with the Sprite Tool. Other cameras result in the game world being viewed in other perspectives.
-
-If you want to learn more about setting up for different camera perspectives, see [Setting Up Different Cameras](Setting_Up_Different_Cameras.md).
+This example shows just one of the possible camera perspectives that you can use with the Sprite Tool. Other cameras result in the game world being viewed in other perspectives.  
+Do have a try at experimenting with the different camera setups and find the one that you like the most!
