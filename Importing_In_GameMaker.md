@@ -2,20 +2,22 @@
 
 Once you have exported a couple of images using the Sprite Tool you can import them in GameMaker and create sprites from them.
 
-On this tutorial page we will look at the steps needed to create a player character viewed using an isometric camera under 45 degrees that can move in 8 directions with a couple of animations: idle, attacking and running.
+On this page we will look at the steps needed to create a player character viewed using an isometric 45 degree camera that can move in 8 directions with a couple of animations: idle, attacking and running.
 
 ### Exporting Sprites
 
-First you need a couple of sprites to use for your character. In this example we use the following settings in the [Export Options](Export_Options.md) panel: 
+First you need a couple of sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options.md) panel: 
 
 ![Image](/images/Export_Settings_Example.png)
 
 The sprite size is set to 256x256 pixels.  
 The camera is an isometric camera that looks at the character from a 45 degree angle.  
 The model has been moved along the z axis by -1 to make sure it is nicely centered on the final image and the scale is set to 0.8 to make sure the entire animation stays within the 256x256 region.  
-Rotations is set to 8 as we want the player character to move in 8 directions.
+Rotations is set to 8 as the character needs animations in 8 directions.
 
 Click the `Export` button here to generate the images.
+
+
 
 #### Exporting Multiple Sprites
 
