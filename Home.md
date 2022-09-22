@@ -13,24 +13,24 @@ This is the main interface of the 3D-2D tool:
 ### Top Menu Bar
 Here you can find the typical `File` menu. Under `File` you can create a new empty project, save the current one or load a saved project.
 
-### [Main Pane](Main.md)
+### [Main Pane](Main)
 This is where you will spend most of your time configuring your models and lighting.
 
-### [Viewport](Viewport.md)
+### [Viewport](Viewport)
 Here you can navigate around the model and preview it from any angle. You can also change its position, rotation and scale using a transformation gizmo.
 
-### [Animation Player](Animation_Player.md)
+### [Animation Player](Animation_Player)
 Here you will see every frame of the currently selected animation. You can also configure animation framerate and select which animation frames you would like to export.
 
 ## Exporting from Blender
 
 You may already have a model file, complete with textures and animations. If not, you can create or import a model in [Blender](https://www.blender.org/) and then export it for use with the Sprite Tool.
 
-To learn more about preparing models for use with the Sprite Tool and exporting them, see [Exporting From Blender](Exporting_From_Blender.md).
+To learn more about preparing models for use with the Sprite Tool and exporting them, see [Exporting From Blender](Exporting_From_Blender).
 
 ## Importing in GameMaker
 
-Once you've generated image files with this tool you can [import them in GameMaker](Importing_In_GameMaker.md).
+Once you've generated image files with this tool you can [import them in GameMaker](Importing_In_GameMaker).
 
 ## Current limitations
 - All models loaded need to have texture coordinates (i.e. be [UV unwrapped](https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/index.html)) and have normal vectors because of the shaders currently used for rendering models and the vertex format specified in them.

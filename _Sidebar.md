@@ -1,19 +1,19 @@
-## [Overview](Home.md)
+## [Overview](Home)
 
-## [Main Pane](Main.md)
+## [Main Pane](Main)
 
-### [Model Tab](Main.md#model-tab)
+### [Model Tab](Main#model-tab)
 
-### [Attachments Tab](Main.md#attachments-tab)
+### [Attachments Tab](Main#attachments-tab)
 
-## [Viewport](Viewport.md)
+## [Viewport](Viewport)
 
-### [Controls](Viewport.md#controls)
+### [Controls](Viewport#controls)
 
-## [Animation Player](Animation_Player.md)
+## [Animation Player](Animation_Player)
 
-## [Export Options](Export_Options.md)
+## [Export Options](Export_Options)
 
-## [Exporting from Blender](Exporting_From_Blender.md)
+## [Exporting from Blender](Exporting_From_Blender)
 
-## [Importing in GameMaker](Importing_In_GameMaker.md)
+## [Importing in GameMaker](Importing_In_GameMaker)
