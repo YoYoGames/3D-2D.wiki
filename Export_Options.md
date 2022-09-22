@@ -2,7 +2,7 @@
 
 Here you can configure your export settings, preview your final sprite, and perform the export.
 
-![Export Options](/images/Export_Options.png)
+![Export Options](images/Export_Options.png)
 
 ### Preview
 
