@@ -60,11 +60,11 @@ The `_strip55` suffix tells GameMaker that this is an image strip that contains 
 
 All sprites are created with a name that corresponds to the filename: 
 
-![Sprites Unstructured](/images/Sprites_Unstructured.png)
+![Sprites Unstructured](images/Sprites_Unstructured.png)
 
 This may not be too clear and you might want to rename the sprites. Here we will add a `spr_` prefix and remove the part starting with `_strip`. All sprites of a given animation will also go into their own group (see [The Asset Browser](https://manual.yoyogames.com/Introduction/The_Asset_Browser.htm)): 
 
-![Sprite Folder Structure](/images/Sprite_Folder_Structure.png)
+![Sprite Folder Structure](images/Sprite_Folder_Structure.png)
 
 > **TIP** You can also apply [Tags](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Assets_And_Tags/Assets_And_Tags.htm) to a selection of sprites using the [Inspector](https://manual.yoyogames.com/IDE_Tools/The_Inspector.htm) or by right-clicking a group in the [Asset Browser](https://manual.yoyogames.com/Introduction/The_Asset_Browser.htm) and assigning tags there.  
 For example, all the new sprites would get the tag `player`, all sprites under the "idle" group would get the `idle` tag, etc.
@@ -82,7 +82,7 @@ For the player character used in this example we set the origin to an x value of
 
 Once you have all the sprites imported you can use them for an animated player character. Using the sprites imported above it looks like this: 
 
-![Result](/images/Result.gif)
+![Result](images/Result.gif)
 
 ### Other Camera Perspectives
 

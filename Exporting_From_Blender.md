@@ -4,11 +4,11 @@
 
 Before exporting from Blender, make sure that you have [applied all transforms](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/apply.html#transforms) to your model, which would result in the model's transforms looking like this (location and rotation is all 0s and scale is all 1s):
 
-![Exporting from Blender](/images/Exporting_from_Blender.png)
+![Exporting from Blender](images/Exporting_from_Blender.png)
 
 If yours looks different, you can apply transforms by selecting `Object` > `Apply` > `All Transforms`: 
 
-![Apply Transforms in Blender](/images/Apply_Transforms_Blender.png)
+![Apply Transforms in Blender](images/Apply_Transforms_Blender.png)
 
 This option is accessed from the top menu inside of your 3D Viewport.
 
@@ -25,4 +25,4 @@ This is caused by the fact that different file formats use different coordinate 
 
 For FBX we would recommend using -X axis as forward and -Z axis as up:
 
-![FBX Export Preset for Blender](/images/FBX_Preset_Blender.png)
+![FBX Export Preset for Blender](images/FBX_Preset_Blender.png)

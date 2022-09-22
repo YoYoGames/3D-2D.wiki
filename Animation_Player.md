@@ -2,7 +2,7 @@
 
 The Animation Player displays the frames of your animation, and lets you modify it.
 
-![Animation Player](/images/Animation_Player.png)
+![Animation Player](images/Animation_Player.png)
 
 ### Frame Rate
 

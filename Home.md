@@ -8,7 +8,7 @@ This wiki contains the documentation for the 3D-2D Sprite Tool for [GameMaker](h
 
 This is the main interface of the 3D-2D tool:
 
-![Overview](/images/Overview.png)
+![Overview](images/Overview.png)
 
 ### Top Menu Bar
 Here you can find the typical `File` menu. Under `File` you can create a new empty project, save the current one or load a saved project.
