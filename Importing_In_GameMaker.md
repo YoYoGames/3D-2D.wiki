@@ -8,7 +8,7 @@ Here we will look at the steps needed to create a player character viewed using 
 
 First you need to export sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options.md) panel: 
 
-![Image](/images/Export_Settings_Example.png)
+![Image](images/Export_Settings_Example.png)
 
 The sprite size is set to 256x256 pixels.  
 
@@ -20,7 +20,7 @@ Rotations is set to 8 as the character needs animations in 8 directions.
 
 Click the `Export` button here to generate the images. The tool will start exporting all the images and display the progress: 
 
-![Sprite Tool Processing](/images/Sprite_Tool_Processing.gif)
+![Sprite Tool Processing](images/Sprite_Tool_Processing.gif)
 
 ### Exporting Various Models
 
@@ -38,7 +38,7 @@ Models exported with different lighting may look very different when they are ex
 
 |Intended lighting setup (ambient+diffuse)|Setup with a missing diffuse light (only ambient)|
 |----|----|
-|![Player Idle Sprite](/images/Player_Idle_Sprite.png)|![Player Idle Sprite Missing Directional](/images/Player_Idle_Sprite_Missing_Directional.png)|
+|![Player Idle Sprite](images/Player_Idle_Sprite.png)|![Player Idle Sprite Missing Directional](images/Player_Idle_Sprite_Missing_Directional.png)|
 
 ### Export Folder Contents
 
@@ -46,7 +46,7 @@ After the export is done, you should have a list of PNG images in the folder tha
 
 It should look something like this: 
 
-![Image Folder Contents](/images/Image_Folder_Contents.png)
+![Image Folder Contents](images/Image_Folder_Contents.png)
 
 There are a total of 24 files in the directory: the number of animations (3) times the number of rotations (8).
 
