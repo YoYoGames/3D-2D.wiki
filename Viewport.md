@@ -1,16 +1,18 @@
 ## Viewport
 
-The Viewport is where you can look at the model from all sides.
+Here you can preview the model from any angle, and make modifications to it.
 
 ![Viewport](/images/Viewport.png)
 
 ### Camera
 
-Here you can select from predefined camera views. If you change the camera angle, this automatically changes to option `Custom`.
+Here you can select a predefined camera view.
+
+If you change the camera angle manually, this option changes to `Custom`.
 
 ### Viewport Controls
 
-A floating toolbar with handy buttons, though some of those are not yet functional! Following is a list of buttons when going from the left to the right:
+A floating toolbar with handy buttons, though some of those are functional yet! Following is a list of buttons from left to right:
 
 1. Toggles grid. Caret opens a menu where you can control grid size and toggle snapping to grid.
 2. Move away from the model/Zoom out.
@@ -22,27 +24,29 @@ A floating toolbar with handy buttons, though some of those are not yet function
 
 ### Export Options
 
-Opens [Export Options](Export_Options.md) pane.
+Opens the [Export Options](Export_Options.md) pane.
 
 ### Render Preview
 
-A collapsible Render Preview, where you can see what the model is going to look like when exported into sprites. You can use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options.md) pane.
+A collapsible Render Preview, where you can see what the model is going to look like when exported into sprites.
+
+Use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options.md) pane.
 
 ### Controls
 
 |Button        |Description|
 |--------------|-----------|
-|`WASD`        |move the camera forward, backwards, to the left and to the right respectively|
-|`E`           |move the camera up|
-|`Q`           |move the camera down|
-|mouse wheel up/down  |zoom in/out|
-|hold middle mouse|change camera position by dragging|
-|Hold Right mouse button|change camera direction|
-|`F`           |reset camera zoom and position
-|left-click model/attachment|select model or attachment|
-|hold left mouse|transform using the selected gizmo, hold `Escape` to undo and cancel the transformation|
+|`W, A, S, D`        |Move the camera forward, backwards, left and right respectively|
+|`E`           |Move the camera up|
+|`Q`           |Move the camera down|
+|Mouse wheel scroll up/down  |Zoom in/out|
+|Hold middle mouse|Change camera position by dragging|
+|Hold right mouse button|Change camera direction|
+|`F`           |Reset camera zoom and position
+|Left-click model/attachment|Select model or attachment|
+|Hold left mouse|Transform using the selected gizmo, hold `Escape` to undo and cancel the transformation|
 |`Alt`          |Hold while dragging a gizmo to temporarily disable snapping to grid and angle snapping|
-|`Tab`          |change between move, rotate and scale modes of the transformation gizmo
+|`Tab`          |Change between move, rotate and scale modes of the transformation gizmo
 
 |Move                                 |Rotate                                   |Scale                                 |
 |-------------------------------------|-----------------------------------------|--------------------------------------|

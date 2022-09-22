@@ -15,3 +15,5 @@
 ## [Export Options](Export_Options.md)
 
 ## [Exporting from Blender](Exporting_From_Blender.md)
+
+## [Importing in GameMaker](Importing_In_GameMaker.md)
