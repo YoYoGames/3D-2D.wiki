@@ -2,7 +2,7 @@
 
 Here you can preview the model from any angle, and make modifications to it.
 
-![Viewport](/images/Viewport.png)
+![Viewport](images/Viewport.png)
 
 ### Camera
 
@@ -24,13 +24,13 @@ A floating toolbar with handy buttons, though some of those are functional yet! 
 
 ### Export Options
 
-Opens the [Export Options](Export_Options.md) pane.
+Opens the [Export Options](Export_Options) pane.
 
 ### Render Preview
 
 A collapsible Render Preview, where you can see what the model is going to look like when exported into sprites.
 
-Use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options.md) pane.
+Use the arrow buttons to change the camera used when exporting the model. The cogwheel icon button also opens the [Export Options](Export_Options) pane.
 
 ### Controls
 
@@ -50,4 +50,4 @@ Use the arrow buttons to change the camera used when exporting the model. The co
 
 |Move                                 |Rotate                                   |Scale                                 |
 |-------------------------------------|-----------------------------------------|--------------------------------------|
-|![Move Gizmo](/images/Gizmo_Move.png)|![Rotate Gizmo](/images/Gizmo_Rotate.png)|![Scale Gizmo](/images/Gizmo_Scale.png)|
+|![Move Gizmo](images/Gizmo_Move.png)|![Rotate Gizmo](images/Gizmo_Rotate.png)|![Scale Gizmo](images/Gizmo_Scale.png)|

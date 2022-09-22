@@ -4,7 +4,7 @@
 
 In the Model Tab you can load a main model and configure it.
 
-![Model_Tab](/images/Model_Tab.png)
+![Model_Tab](images/Model_Tab.png)
 
 #### Import
 
@@ -24,7 +24,7 @@ Here you can find and switch between all animations that the main model has.
 
 #### Materials
 
-Here you can find all materials that the main model has. When you put your mouse cursor over a material, parts of the model that use the material will be highlighted with a purple border (in the [Viewport](Viewport.md)).
+Here you can find all materials that the main model has. When you put your mouse cursor over a material, parts of the model that use the material will be highlighted with a purple border (in the [Viewport](Viewport)).
 
 When you click on a material sphere, you can select a texture that the material uses. A loaded texture can be removed using the little cross button.
 
@@ -36,7 +36,7 @@ Here you can enable/disable and configure the color of the ambient light.
 
 #### Directional Lights
 
-![Direction_Light](/images/Directional_Light.png)
+![Direction_Light](images/Directional_Light.png)
 
 Here you can configure directional lights. The `Enabled` checkbox enables/disables all added directional lights.
 
@@ -48,7 +48,7 @@ Use the trash can button to delete a directional light.
 
 In the Attachments tab you can load and configure attachments. Attachments are secondary models, available only when the main one is imported.
 
-![Attachments_Tab](/images/Attachments_Tab.png)
+![Attachments_Tab](images/Attachments_Tab.png)
 
 #### Attachments List
 
