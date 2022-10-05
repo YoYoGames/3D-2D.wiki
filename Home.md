@@ -4,6 +4,15 @@ Welcome to the 3D-2D Sprite Tool wiki!
 
 This wiki contains the documentation for the 3D-2D Sprite Tool for [GameMaker](https://gamemaker.io/en).
 
+## Using the Tool
+
+1. Load a main model and change its settings: its transform and texture images per material. This is done in the [Model tab](Main.md#model-tab).
+2. Set the [ambient](Main.md#ambient-light) and [directional lights](Main.md#directional-lights) to be used.
+3. Load attachments to be used with the model. You can do this in the [Attachments tab](Main.md#attachments-tab).
+4. Preview and configure the animation frames in the [Viewport](Viewport.md).
+5. Export the model in the [Export Options](Export_Options.md).
+6. [Import the generated images in GameMaker](Importing_In_GameMaker.md).
+
 ## Overview
 
 This is the main interface of the 3D-2D tool:
