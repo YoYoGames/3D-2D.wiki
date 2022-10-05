@@ -6,12 +6,14 @@ This wiki contains the documentation for the 3D-2D Sprite Tool for [GameMaker](h
 
 ## Using the Tool
 
-1. Load a main model and change its settings: its transform and texture images per material. This is done in the [Model tab](Main.md#model-tab).
-2. Set the [ambient](Main.md#ambient-light) and [directional lights](Main.md#directional-lights) to be used.
-3. Load attachments to be used with the model. You can do this in the [Attachments tab](Main.md#attachments-tab).
-4. Preview and configure the animation frames in the [Viewport](Viewport.md).
-5. Export the model in the [Export Options](Export_Options.md).
-6. [Import the generated images in GameMaker](Importing_In_GameMaker.md).
+1. Select a main model file in the [`Model` tab](Main.md#model-tab) of the Main Pane using the ellipsis `...` and load it using the `Import` button.
+2. Click the materials under `Materials` to select the texture images to use for them.
+3. Under `Ambient Light` and `Directional Lights` set the [ambient](Main.md#ambient-light) and [directional lights](Main.md#directional-lights) to use. By default the tool adds one ambient light and one directional light, both white.
+4. Click the [Attachments tab](Main.md#attachments-tab) of the Main Pane to load the attachments to use with the model.
+5. Preview and configure the animation frames in the [Viewport](Viewport.md).
+6. Open the [Export Options](Export_Options.md) on the right of the tool.
+6. Export the model in the [Export Options](Export_Options.md).
+7. [Import](Importing_In_GameMaker.md) the generated images in GameMaker.
 
 ## Overview
 
