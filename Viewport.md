@@ -14,19 +14,15 @@ If you change the camera angle manually, this option changes to `Custom`.
 
 A floating toolbar with handy buttons, though some of those are functional yet! Following is a list of buttons from left to right:
 
-![Toggle Grid](images/Icon_Grid_Caret.png) Toggles grid. Caret opens a menu where you can control grid size and toggle snapping to grid.
-
-![Zoom Out](images/Icon_Zoom_Out.png) Move away from the model/Zoom out.
-
-![Reset Zoom](images/Icon_Zoom_Reset.png) Reset zoom.
-
-![Zoom In](images/Icon_Zoom_In.png) Move closer to the model/Zoom in.
-
-![Reset Camera and Zoom](images/Icon_Reset_Camera_Zoom.png) Reset zoom and camera position.
-
-![Additional Gizmo Settings](images/Icon_Gizmo_Settings.png) Caret opens a menu with additional gizmo settings.
-
-![Select Gizmo](images/Icon_Gizmo_Caret.png) Change between move, rotate and scale gizmo.
+|Icon|Description|
+|---|---|
+|![Toggle Grid](images/Icon_Grid_Caret.png)| Toggles grid. Caret opens a menu where you can control grid size and toggle snapping to grid.|
+|![Zoom Out](images/Icon_Zoom_Out.png)|Move away from the model/Zoom out.|
+|![Reset Zoom](images/Icon_Zoom_Reset.png)|Reset zoom.|
+|![Zoom In](images/Icon_Zoom_In.png)|Move closer to the model/Zoom in.|
+|![Reset Camera and Zoom](images/Icon_Reset_Camera_Zoom.png)|Reset zoom and camera position.|
+|![Additional Gizmo Settings](images/Icon_Gizmo_Settings.png)|Caret opens a menu with additional gizmo settings.|
+|![Select Gizmo](images/Icon_Gizmo_Caret.png)|Change between move, rotate and scale gizmo.|
 
 ### Export Options
 
