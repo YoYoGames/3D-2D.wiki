@@ -37,6 +37,11 @@ This part contains settings related to exporting the model attachments.
 
 When `Attached Only` is enabled, the main model is hidden in the exported sprites, and only the attachments are visible. The attachments would be occluded in places where the main model would be in front.
 
+|Export Model Only|Export Attached|Export Attached + Attached Only|
+|----------------|---------------|-------------|
+|![Export Attached](images/Player_Attack_Sprite_Model_Only.png)|![Export Attached](images/Player_Attack_Sprite_Attachments.png)|![Export Attached Only](images/Player_Attack_Sprite_No_Attachments.png)|
+|![Export Model Only](images/Export_Attached_None.png)|![Export Model+Attached](images/Export_Attached_Both.png)|![Export Attached Only](images/Export_Attached_Only.png)|
+
 ### Export
 
 Here you can set the path where the sprites will be exported.
