@@ -6,14 +6,21 @@ This wiki contains the documentation for the 3D-2D Sprite Tool for [GameMaker](h
 
 ## Using the Tool
 
-1. Select a main model file in the [`Model` tab](Main.md#model-tab) of the Main Pane using the ellipsis `...` and load it using the `Import` button.
-2. Click the materials under `Materials` to select the texture images to use for them.
-3. Under `Ambient Light` and `Directional Lights` set the [ambient](Main.md#ambient-light) and [directional lights](Main.md#directional-lights) to use. By default the tool adds one ambient light and one directional light, both white.
-4. Click the [Attachments tab](Main.md#attachments-tab) of the Main Pane to load the attachments to use with the model.
-5. Preview and configure the animation frames in the [Viewport](Viewport.md).
-6. Open the [Export Options](Export_Options.md) on the right of the tool.
-6. Export the model in the [Export Options](Export_Options.md).
-7. [Import](Importing_In_GameMaker.md) the generated images in GameMaker.
+1. Load and configure a main model: 
+    1. Select a main model file in the [`Model` tab](Main.md#model-tab) of the [Main Pane](Main) using the ellipsis `...` and load it using the `Import` button.
+    2. Adjust its transform to position it in the [Viewport](Viewport).
+    3. Configure the materials. Click the materials under `Materials` to load the correct texture images to use for them. Flip UVs if needed.
+    4. Configure the lighting to use for the model. Under `Ambient Light` and `Directional Lights` configure the [ambient](Main.md#ambient-light) and up to 8 [directional](Main.md#directional-lights) lights.
+2. Open the [Attachments tab](Main.md#attachments-tab) of the [Main Pane](Main) to add attachments to the main model.  
+For every attachment that you want to add: 
+    1. Click `Add Attachment` to add a new attachment to the list, then click the ellipsis `...` under `Settings` to select and load the model file for the attachment.
+    2. Adjust the model's transform relative to the main model or relative to the selected bone of the main model.
+    3. Configure the materials in the same way as with the main model.
+3. If needed, adjust the animation frame rate in the [Animation Player](Animation_Player.md) and deselect the frames that you don't want to include in the final animation.
+4. Open the [Export Options](Export_Options.md) on the right of the tool:
+    1. 
+    1. Export the model in the [Export Options](Export_Options.md).
+5. [Import](Importing_In_GameMaker.md) the generated images in GameMaker.
 
 ## Overview
 

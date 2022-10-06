@@ -10,6 +10,8 @@ This input controls the animation frame rate of **all** animations. The higher t
 
 Changing this value also resets which frames are selected for export.
 
+> **NOTE** The maximum frame rate that you can set is 60 FPS. If you enter a higher value the FPS will be set to 60.
+
 ### Play
 
 Using this button you can play/pause the currently selected animation.
