@@ -6,21 +6,28 @@ This wiki contains the documentation for the 3D-2D Sprite Tool for [GameMaker](h
 
 ## Using the Tool
 
-1. Load and configure a main model: 
-    1. Select a main model file in the [`Model` tab](Main.md#model-tab) of the [Main Pane](Main) using the ellipsis `...` and load it using the `Import` button.
-    2. Adjust its transform to position it in the [Viewport](Viewport).
-    3. Configure the materials. Click the materials under `Materials` to load the correct texture images to use for them. Flip UVs if needed.
-    4. Configure the lighting to use for the model. Under `Ambient Light` and `Directional Lights` configure the [ambient](Main.md#ambient-light) and up to 8 [directional](Main.md#directional-lights) lights.
-2. Open the [Attachments tab](Main.md#attachments-tab) of the [Main Pane](Main) to add attachments to the main model.  
+1. Load and configure a main model in the [`Model` tab](Main#model-tab) of the [Main Pane](Main): 
+    1. Select a main model file using the ellipsis `...` and load it using the `Import` button.
+    2. If needed, adjust the [transform](Main#transformation) to position it in the [Viewport](Viewport).
+    3. Configure the [materials](Main#materials). Click each of the materials under `Materials` to load the correct texture images to use for them. [Flip UVs](Main#flip-uv-horvert) if needed.
+    4. Configure the lighting to use for the model. Under `Ambient Light` and `Directional Lights`, configure the [ambient light](Main#ambient-light) and up to 8 [directional lights](Main#directional-lights).
+2. Open the [Attachments tab](Main#attachments-tab) of the [Main Pane](Main) to add attachments to the main model.  
 For every attachment that you want to add: 
-    1. Click `Add Attachment` to add a new attachment to the list, then click the ellipsis `...` under `Settings` to select and load the model file for the attachment.
-    2. Adjust the model's transform relative to the main model or relative to the selected bone of the main model.
-    3. Configure the materials in the same way as with the main model.
-3. If needed, adjust the animation frame rate in the [Animation Player](Animation_Player.md) and deselect the frames that you don't want to include in the final animation.
-4. Open the [Export Options](Export_Options.md) on the right of the tool:
-    1. 
-    1. Export the model in the [Export Options](Export_Options.md).
-5. [Import](Importing_In_GameMaker.md) the generated images in GameMaker.
+    1. Click `Add Attachment` to add a new attachment to the [list](Main#attachments-list), then click the ellipsis `...` under `Settings` to select and load the model file for the attachment.
+    2. Adjust the attachment's [transform](Main#transformation-1) relative to the main model or relative to the selected [bone](Main#attach-to-bone) of the main model.
+    3. Configure the [materials](Main#material-list) in the same way as the main model.
+3. If needed, adjust the [animation frame rate](Animation_Player#frame-rate) in the [Animation Player](Animation_Player) and deselect the [frames](Animation_Player#frame-previews) that you want to exclude from the final animation.
+4. Open the [Export Options](Export_Options) on the right of the tool:
+    1. Set the [sprite size](Export_Options#sprite-size) that you want to use.
+    2. Select the [camera](Export_Options#camera) to use.
+    3. Adjust the [transform](Export_Options#transform) to keep the entire model within the chosen sprite size.
+    4. Choose [which parts](Export_Options#attachments) of the model to export: only the main model, the main model with attachments or attachments only.
+    5. Choose the [number of rotations](Export_Options#rotations).
+    6. Set the [export](Export_Options#export) file path by clicking the ellipsis `...`
+    7. Click `Export` to export all animations as image strips and wait for the tool to complete the export.
+5. [Import](Importing_In_GameMaker) the generated images in GameMaker.
+
+If you created a save file before then you can load that instead via `File` > `Open` in the [Top Menu Bar](#top-menu-bar). Save files store all the information that's needed and have a `.json` file extension. The original model files and texture images are stored together with the `.json` file.
 
 ## Overview
 
