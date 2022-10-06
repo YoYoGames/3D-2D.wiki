@@ -6,7 +6,7 @@ Here we will look at the steps needed to create a player character viewed using 
 
 ### Exporting Sprites
 
-First you need to export sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options.md) panel: 
+First you need to export sprites to use for your character. Here we use the following settings in the [Export Options](Export_Options) panel: 
 
 ![Image](images/Export_Settings_Example.png)
 
