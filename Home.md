@@ -27,7 +27,7 @@ For every attachment that you want to add:
     7. Click `Export` to export all animations as image strips and wait for the tool to complete the export.
 5. [Import](Importing_In_GameMaker) the generated images in GameMaker.
 
-If you created a save file before then you can load that instead via `File` > `Open` in the [Top Menu Bar](#top-menu-bar). Save files store all the information that's needed and have a `.json` file extension. The original model files and texture images are stored together with the `.json` file.
+If you created a save file with the tool earlier, you can load that using `File` > `Open` in the [Top Menu Bar](#top-menu-bar). Save files store all required information and have a `.json` file extension. The original model files and texture images are stored together with the `.json` file.
 
 ## Overview
 
